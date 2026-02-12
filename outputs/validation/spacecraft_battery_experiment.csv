@@ -1,0 +1,5 @@
+battery_wh,total_value,num_obs,num_dl,worst_bucket_ops,duty_violated
+50.0,8.0,8,1,7,0
+100.0,6.0,6,3,7,0
+200.0,6.0,6,3,7,0
+400.0,6.0,6,3,7,0

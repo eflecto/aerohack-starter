@@ -1,0 +1,29 @@
+{
+  "status": "OPTIMAL",
+  "objective": 199.0,
+  "legs": [
+    {
+      "name": "leg_0_1",
+      "chosen": 1,
+      "start_s": 0,
+      "end_s": 199,
+      "meta": {
+        "from": 0,
+        "to": 1,
+        "dist_m": 3982.4412681961876,
+        "geofence_intersect": true
+      }
+    }
+  ],
+  "metrics": {
+    "total_time_s": 199,
+    "total_energy_wh": 6.633333333333334,
+    "min_battery_wh": 293.3666666666667,
+    "battery_violated": false
+  },
+  "monte_carlo": {
+    "n_runs": 100.0,
+    "success_rate": 1.0,
+    "worst_min_battery_wh": 291.781889011317
+  }
+}

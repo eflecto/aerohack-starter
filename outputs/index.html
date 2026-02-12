@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>AeroHack Results - Mission Planning Dashboard</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+        }
+        .results-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .result-card {
+            background: #f8f9fa;
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .result-card h2 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .metric:last-child {
+            border-bottom: none;
+        }
+        .metric-label {
+            font-weight: bold;
+            color: #555;
+        }
+        .metric-value {
+            color: #667eea;
+            font-weight: 600;
+        }
+        .status-optimal {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .graphs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .graph-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            border: 2px solid #667eea;
+        }
+        .graph-section h3 {
+            color: #667eea;
+            margin-top: 0;
+            text-align: center;
+        }
+        .graph-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .wide-graph {
+            grid-column: 1 / -1;
+        }
+        .timestamp {
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 AeroHack Mission Planning Results</h1>
+        <p class="subtitle">End-to-End Aircraft & Spacecraft Scheduling</p>
+        
+        <h2 style="color: #667eea; border-bottom: 2px solid #667eea; padding-bottom: 10px;">📊 Mission Summary</h2>
+        
+        <div class="results-grid">
+            <div class="result-card">
+                <h2>🛩️ Aircraft Mission</h2>
+                <div class="metric">
+                    <span class="metric-label">Status:</span>
+                    <span class="metric-value status-optimal">OPTIMAL ✓</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Total Time:</span>
+                    <span class="metric-value">199 seconds</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Energy Consumed:</span>
+                    <span class="metric-value">6.63 Wh</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Min Battery:</span>
+                    <span class="metric-value">293.37 Wh</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Battery Violated:</span>
+                    <span class="metric-value" style="color: #28a745;">NO ✓</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">MC Success Rate:</span>
+                    <span class="metric-value">100% (100 runs)</span>
+                </div>
+            </div>
+            
+            <div class="result-card">
+                <h2>🛰️ Spacecraft Mission</h2>
+                <div class="metric">
+                    <span class="metric-label">Status:</span>
+                    <span class="metric-value status-optimal">OPTIMAL ✓</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Observations:</span>
+                    <span class="metric-value">64 scheduled</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Downlinks:</span>
+                    <span class="metric-value">1 scheduled</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Total Value:</span>
+                    <span class="metric-value">65.0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Targets Observed:</span>
+                    <span class="metric-value">2 targets</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Horizon:</span>
+                    <span class="metric-value">2 days (48 hours)</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="color: #667eea; border-bottom: 2px solid #667eea; padding-bottom: 10px;">📈 Visualizations</h2>
+        
+        <div class="graphs">
+            <div class="graph-section">
+                <h3>🛩️ Aircraft Battery Profile</h3>
+                <img src="aircraft_battery.png" alt="Aircraft Battery Profile">
+                <p style="text-align: center; color: #666; margin: 10px 0 0 0;">Battery level throughout the mission showing stability and safety margin.</p>
+            </div>
+            
+            <div class="graph-section">
+                <h3>🛩️ Aircraft Flight Path</h3>
+                <img src="aircraft_path.png" alt="Aircraft Flight Path">
+                <p style="text-align: center; color: #666; margin: 10px 0 0 0;">Optimal waypoint routing in local coordinates.</p>
+            </div>
+            
+            <div class="graph-section wide-graph">
+                <h3>🛰️ Spacecraft Observation & Downlink Timeline</h3>
+                <img src="spacecraft_schedule.png" alt="Spacecraft Schedule">
+                <p style="text-align: center; color: #666; margin: 10px 0 0 0;">Distribution of observations and downlinks over the 2-day mission horizon.</p>
+            </div>
+        </div>
+
+        <div class="timestamp">
+            Generated on February 12, 2026 | AeroHack CP-SAT Unified Scheduler
+        </div>
+    </div>
+</body>
+</html>

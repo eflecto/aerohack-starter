@@ -1,0 +1,28 @@
+{
+  "aircraft": {
+    "status": "OPTIMAL",
+    "objective": 199.0,
+    "metrics": {
+      "total_time_s": 199,
+      "total_energy_wh": 6.633333333333334,
+      "min_battery_wh": 293.3666666666667,
+      "battery_violated": false
+    },
+    "monte_carlo": {
+      "n_runs": 100.0,
+      "success_rate": 1.0,
+      "worst_min_battery_wh": 291.781889011317
+    }
+  },
+  "spacecraft": {
+    "status": "OPTIMAL",
+    "objective": 649999831130.0,
+    "metrics": {
+      "total_value": 65.0,
+      "delivered_value_proxy": 1.0,
+      "num_obs": 64,
+      "num_dl": 1,
+      "unique_targets_observed": 2
+    }
+  }
+}

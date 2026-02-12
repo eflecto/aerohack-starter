@@ -1,0 +1,669 @@
+{
+  "status": "OPTIMAL",
+  "objective": 649999831130.0,
+  "num_activities": 96,
+  "num_chosen": 65,
+  "metrics": {
+    "total_value": 65.0,
+    "delivered_value_proxy": 1.0,
+    "num_obs": 64,
+    "num_dl": 1,
+    "unique_targets_observed": 2
+  },
+  "violations": {
+    "battery_violated": false,
+    "duty_cycle_violated": false
+  },
+  "schedule": [
+    {
+      "name": "OBS_T2_1",
+      "start_s": 0,
+      "end_s": 60,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_0",
+      "start_s": 60,
+      "end_s": 120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_3",
+      "start_s": 5400,
+      "end_s": 5460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_2",
+      "start_s": 5460,
+      "end_s": 5520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_5",
+      "start_s": 10800,
+      "end_s": 10860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_4",
+      "start_s": 10860,
+      "end_s": 10920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_7",
+      "start_s": 16200,
+      "end_s": 16260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_6",
+      "start_s": 16260,
+      "end_s": 16320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_9",
+      "start_s": 21600,
+      "end_s": 21660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_8",
+      "start_s": 21660,
+      "end_s": 21720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_11",
+      "start_s": 27000,
+      "end_s": 27060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_10",
+      "start_s": 27060,
+      "end_s": 27120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_13",
+      "start_s": 32400,
+      "end_s": 32460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_12",
+      "start_s": 32460,
+      "end_s": 32520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_14",
+      "start_s": 37800,
+      "end_s": 37860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_15",
+      "start_s": 37860,
+      "end_s": 37920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_17",
+      "start_s": 43200,
+      "end_s": 43260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_16",
+      "start_s": 43260,
+      "end_s": 43320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_18",
+      "start_s": 48600,
+      "end_s": 48660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_19",
+      "start_s": 48660,
+      "end_s": 48720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_21",
+      "start_s": 54000,
+      "end_s": 54060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_20",
+      "start_s": 54060,
+      "end_s": 54120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_23",
+      "start_s": 59400,
+      "end_s": 59460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_22",
+      "start_s": 59460,
+      "end_s": 59520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_24",
+      "start_s": 64800,
+      "end_s": 64860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_25",
+      "start_s": 64860,
+      "end_s": 64920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_26",
+      "start_s": 70200,
+      "end_s": 70260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_27",
+      "start_s": 70260,
+      "end_s": 70320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_29",
+      "start_s": 75600,
+      "end_s": 75660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_28",
+      "start_s": 75660,
+      "end_s": 75720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_30",
+      "start_s": 81000,
+      "end_s": 81060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_31",
+      "start_s": 81060,
+      "end_s": 81120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_32",
+      "start_s": 86400,
+      "end_s": 86460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_33",
+      "start_s": 86460,
+      "end_s": 86520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_34",
+      "start_s": 91800,
+      "end_s": 91860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_35",
+      "start_s": 91860,
+      "end_s": 91920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_37",
+      "start_s": 97200,
+      "end_s": 97260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_36",
+      "start_s": 97260,
+      "end_s": 97320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_39",
+      "start_s": 102600,
+      "end_s": 102660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_38",
+      "start_s": 102660,
+      "end_s": 102720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_41",
+      "start_s": 108000,
+      "end_s": 108060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_40",
+      "start_s": 108060,
+      "end_s": 108120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_43",
+      "start_s": 113400,
+      "end_s": 113460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_42",
+      "start_s": 113460,
+      "end_s": 113520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_44",
+      "start_s": 118800,
+      "end_s": 118860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_45",
+      "start_s": 118860,
+      "end_s": 118920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_47",
+      "start_s": 124200,
+      "end_s": 124260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_46",
+      "start_s": 124260,
+      "end_s": 124320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_49",
+      "start_s": 129600,
+      "end_s": 129660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_48",
+      "start_s": 129660,
+      "end_s": 129720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_50",
+      "start_s": 135000,
+      "end_s": 135060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_51",
+      "start_s": 135060,
+      "end_s": 135120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_53",
+      "start_s": 140400,
+      "end_s": 140460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_52",
+      "start_s": 140460,
+      "end_s": 140520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_55",
+      "start_s": 145800,
+      "end_s": 145860,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_54",
+      "start_s": 145860,
+      "end_s": 145920,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T1_56",
+      "start_s": 151200,
+      "end_s": 151260,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_57",
+      "start_s": 151260,
+      "end_s": 151320,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T2_59",
+      "start_s": 156600,
+      "end_s": 156660,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_58",
+      "start_s": 156660,
+      "end_s": 156720,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_61",
+      "start_s": 162000,
+      "end_s": 162060,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_60",
+      "start_s": 162060,
+      "end_s": 162120,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "OBS_T2_63",
+      "start_s": 167400,
+      "end_s": 167460,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T2"
+      }
+    },
+    {
+      "name": "OBS_T1_62",
+      "start_s": 167460,
+      "end_s": 167520,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 60,
+        "target": "T1"
+      }
+    },
+    {
+      "name": "DL_GS1_31",
+      "start_s": 168750,
+      "end_s": 168870,
+      "value": 1.0,
+      "meta": {
+        "duration_s": 120,
+        "station": "GS1"
+      }
+    }
+  ]
+}
